@@ -1,56 +1,166 @@
-# Welcome to your Expo app 👋
+# Aplicación Móvil: Ecuador - La Tri
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicación móvil desarrollada con React Native y Expo Go como práctica introductoria al desarrollo móvil.
 
-## Get started
+## Objetivo
 
-1. Install dependencies
+Desarrollar una aplicación móvil básica que incluya:
 
-   ```bash
-   npm install
-   ```
+* Splash Screen con el logo de la Selección Ecuatoriana de Fútbol.
+* Home Screen con información básica del equipo.
+* Navegación automática entre pantallas.
+* Uso de componentes fundamentales de React Native.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## Tecnologías Utilizadas
 
-In the output, you'll find options to open the app in a
+* React Native
+* Expo SDK 56
+* Expo Router
+* TypeScript
+* Node.js
+* Expo Go
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Requisitos Previos
 
-## Get a fresh project
+Instalar:
 
-When you're ready, run:
+### Node.js
+
+Verificar instalación:
 
 ```bash
-npm run reset-project
+node -v
+npm -v
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Git
 
-### Other setup steps
+Verificar instalación:
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+```bash
+git --version
+```
 
-## Learn more
+### Expo Go
 
-To learn more about developing your project with Expo, look at the following resources:
+Instalar en el dispositivo móvil:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+* Android: Google Play Store
+* iOS: App Store
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## Clonar el Proyecto
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+git clone 
+```
+
+Ingresar al directorio: https://github.com/Tisicd/Tri-Mobile.git
+
+```bash
+cd mobile-app
+```
+
+---
+
+## Instalar Dependencias
+
+```bash
+npm install
+```
+
+---
+
+## Ejecutar el Proyecto
+
+Iniciar Expo:
+
+```bash
+npx expo start
+```
+
+o
+
+```bash
+npm start
+```
+
+---
+
+## Ejecutar en un Dispositivo Móvil
+
+1. Abrir Expo Go.
+2. Escanear el código QR generado por Expo.
+3. Esperar la carga de la aplicación.
+
+---
+
+## Estructura del Proyecto
+
+```text
+mobile-app/
+│
+├── assets/
+│   ├── logo.png
+│   └── escudo.png
+│
+├── src/
+│   └── app/
+│       ├── _layout.tsx
+│       ├── index.tsx
+│       └── home.tsx
+│
+├── package.json
+├── tsconfig.json
+└── README.md
+```
+
+---
+
+## Funcionalidades
+
+### Splash Screen
+
+* Logo de la Selección Ecuatoriana.
+* Texto "Ecuador - La Tri".
+* Duración de 3 segundos.
+* Navegación automática al Home.
+
+### Home Screen
+
+* Escudo de Ecuador.
+* Información básica del equipo.
+* Botón interactivo.
+* Diseño basado en los colores oficiales de la selección.
+
+---
+
+## Capturas de Pantalla
+
+### Splash Screen
+
+![alt text](image.png)
+
+### Home Screen
+
+![alt text](image-1.png)
+
+---
+
+## Autor
+
+Nombre: Christian David Tisalema Guachala
+
+Asignatura: Desarrollo de Aplicaciones Móviles
+
+Periodo Académico: 2026-2026
+
+---
+
+## Repositorio
+https://github.com/Tisicd/Tri-Mobile.git
