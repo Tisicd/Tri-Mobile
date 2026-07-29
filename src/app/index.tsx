@@ -1,11 +1,11 @@
-import { useEffect } from "react";
-import { View, Text, Image, StyleSheet } from "react-native";
 import { router } from "expo-router";
+import { useEffect } from "react";
+import { Image, StyleSheet, Text, View } from "react-native";
 
 export default function SplashScreen() {
   useEffect(() => {
     const timer = setTimeout(() => {
-      router.replace("/home");
+      router.replace("/(tabs)");
     }, 3000);
 
     return () => clearTimeout(timer);
@@ -19,7 +19,7 @@ export default function SplashScreen() {
       />
 
       <Text style={styles.title}>
-        Ecuador - La Tri
+        España - La Roja
       </Text>
     </View>
   );
@@ -28,7 +28,7 @@ export default function SplashScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#FFCC00",
+    backgroundColor: "#ff0000",
     justifyContent: "center",
     alignItems: "center",
   },
